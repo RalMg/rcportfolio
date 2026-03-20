@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Geologica:wght@200;300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -22,7 +22,6 @@
   </ul>
 </nav>
 
-<!-- HERO -->
 <section id="hero">
   <div class="hero-lines">
     <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
@@ -32,24 +31,12 @@
       <path d="M800,0 Q880,200 820,400 Q760,600 840,800" stroke="rgba(184,168,144,0.6)" stroke-width="0.6" fill="none"/>
     </svg>
   </div>
-
   <div class="hero-number">RC</div>
-
   <div class="hero-stats">
-    <div class="hstat">
-      <div class="hstat-n">3<em>+</em></div>
-      <div class="hstat-l">Years exp.</div>
-    </div>
-    <div class="hstat">
-      <div class="hstat-n">3.63</div>
-      <div class="hstat-l">GPA · Cum Laude</div>
-    </div>
-    <div class="hstat">
-      <div class="hstat-n">2</div>
-      <div class="hstat-l">Platforms</div>
-    </div>
+    <div class="hstat"><div class="hstat-n">3<em>+</em></div><div class="hstat-l">Years exp.</div></div>
+    <div class="hstat"><div class="hstat-n">3.63</div><div class="hstat-l">GPA · Cum Laude</div></div>
+    <div class="hstat"><div class="hstat-n">2</div><div class="hstat-l">Platforms</div></div>
   </div>
-
   <div class="hero-content">
     <div class="hero-tag">
       <div class="hero-tag-line"></div>
@@ -68,7 +55,6 @@
 
 <div class="divider"></div>
 
-<!-- ABOUT -->
 <section id="about">
   <div class="section-wrap">
     <div class="sec-header reveal">
@@ -87,7 +73,7 @@
         <div class="apanel-row"><span class="apanel-label">Education</span><span class="apanel-val">B.S. CS — UTSA, 2025</span></div>
         <div class="apanel-row"><span class="apanel-label">Current Role</span><span class="apanel-val">JPMorgan Chase</span></div>
         <div class="apanel-row"><span class="apanel-label">Focus</span><span class="apanel-val">Android &amp; iOS</span></div>
-        <div class="apanel-row"><span class="apanel-label">Email</span><span class="apanel-val" style="font-size:14px;"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="780a1914151f4a4c381f15191114561b1715">[email&#160;protected]</a></span></div>
+        <div class="apanel-row"><span class="apanel-label">Email</span><span class="apanel-val" style="font-size:14px;">ralmg24@gmail.com</span></div>
       </div>
     </div>
   </div>
@@ -95,7 +81,6 @@
 
 <div class="divider"></div>
 
-<!-- EXPERIENCE -->
 <section id="experience">
   <div class="section-wrap">
     <div class="sec-header reveal">
@@ -104,7 +89,6 @@
       <h2>Experience</h2>
     </div>
     <div class="exp-list">
-
       <div class="exp-item reveal">
         <div class="exp-left">
           <div class="exp-date">July 2025 — Present</div>
@@ -121,7 +105,6 @@
           </ul>
         </div>
       </div>
-
       <div class="exp-item reveal">
         <div class="exp-left">
           <div class="exp-date">June — Aug 2024</div>
@@ -137,7 +120,6 @@
           </ul>
         </div>
       </div>
-
       <div class="exp-item reveal">
         <div class="exp-left">
           <div class="exp-date">May 2023 — May 2024</div>
@@ -152,14 +134,12 @@
           </ul>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
 <div class="divider"></div>
 
-<!-- PROJECTS -->
 <section id="projects">
   <div class="section-wrap">
     <div class="sec-header reveal">
@@ -190,7 +170,6 @@
 
 <div class="divider"></div>
 
-<!-- SKILLS -->
 <section id="skills">
   <div class="section-wrap">
     <div class="sec-header reveal">
@@ -229,7 +208,6 @@
 
 <div class="divider"></div>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="section-wrap">
     <div class="contact-layout">
@@ -243,7 +221,7 @@
         <a href="https://linkedin.com/in/rchavez24" target="_blank" rel="noopener" class="contact-li-link">↗ Connect on LinkedIn</a>
       </div>
       <div class="reveal">
-        <form class="cf" id="contact-form" action="/api/contact" method="POST">
+        <form class="cf" id="contact-form">
           <div class="cf-row">
             <div class="cf-group">
               <label class="cf-label" for="name">Name</label>
@@ -268,37 +246,9 @@
 
 <footer>
   <span>© 2026 Raul Chavez</span>
-  <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="83f1e2efeee4b1b7c3e4eee2eaefade0ecee">[email&#160;protected]</a></span>
+  <span>ralmg24@gmail.com</span>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-
-
-
-// Scroll reveal
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach((e, i) => {
-    if (e.isIntersecting) { setTimeout(() => e.target.classList.add('in'), i * 80); obs.unobserve(e.target); }
-  });
-}, { threshold: 0.07 });
-document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-// Active nav
-const secs = document.querySelectorAll('section[id]');
-const nls = document.querySelectorAll('.nav-links a');
-window.addEventListener('scroll', () => {
-  let cur = '';
-  secs.forEach(s => { if (window.scrollY >= s.offsetTop - 90) cur = s.id; });
-  nls.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${cur}`));
-}, { passive: true });
-
-// Form
-const form = document.getElementById('contact-form');
-const fstatus = document.getElementById('form-status');
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-  const btn = form.querySelector('button');
-  btn.textContent = 'Sending...'; btn.style.opacity = '0.6';
-  try {
-    const res = await fetch(form.action, { method:'POST', body: new FormData(form), headers:{'Accept':'application/json'} });
-    if (res.ok) { fstatus.textContent = "✓ Sent — I'll be in touch soon."; fstatus.style.color = 'var(
+<script src="js/main.js"></script>
+</body>
+</html>
